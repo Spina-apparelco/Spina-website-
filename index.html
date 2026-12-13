@@ -1,0 +1,398 @@
+
+<div class="products">
+
+  <div class="product">
+    <div class="product-image">SPINA RADIO</div>
+    <h3>SPINA RADIO PLAY T-SHIRT</h3>
+    <p>R350</p>
+    <button onclick="addToCart('SPINA RADIO PLAY T-SHIRT',350)">
+      ADD TO CART
+    </button>
+  </div>
+
+  <div class="product">
+    <div class="product-image">60:22</div>
+    <h3>SPINA 60:22 T-SHIRT</h3>
+    <p>R360</p>
+    <button onclick="addToCart('SPINA 60:22 T-SHIRT',360)">
+      ADD TO CART
+    </button>
+  </div>
+
+  <div class="product">
+    <div class="product-image">SPINA</div>
+    <h3>SPINA CROP TOP</h3>
+    <p>R200</p>
+    <button onclick="addToCart('SPINA CROP TOP',200)">
+      ADD TO CART
+    </button>
+  </div>
+
+  <div class="product">
+    <div class="product-image">MAFIA</div>
+    <h3>SPINA MAFIA TRACKSUIT</h3>
+    <p>R900</p>
+    <button onclick="addToCart('SPINA MAFIA TRACKSUIT',900)">
+      ADD TO CART
+    </button>
+  </div>
+
+</div>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPINA APPAREL | Streetwear</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg,#171717,#050505,#222);
+}
+
+.hero small {
+  letter-spacing: 5px;
+  color: #aaa;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 10vw, 100px);
+  font-weight: 900;
+  letter-spacing: 5px;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #ccc;
+  letter-spacing: 2px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: black;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-title {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #999;
+  margin-bottom: 35px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+}
+
+.product {
+  background: #151515;
+  padding-bottom: 22px;
+  text-align: center;
+}
+
+.product-image {
+  height: 270px;
+  background: linear-gradient(145deg,#292929,#101010);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.product h3 {
+  margin: 20px 0 8px;
+}
+
+.product p {
+  color: #bbb;
+}
+
+.product button {
+  background: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.about {
+  background: #151515;
+  text-align: center;
+}
+
+.about p {
+  color: #bbb;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 20px auto;
+}
+
+.coming {
+  text-align: center;
+  background: white;
+  color: black;
+}
+
+.coming h2 {
+  font-size: 38px;
+  letter-spacing: 4px;
+}
+
+.coming p {
+  margin-top: 15px;
+}
+
+.cart {
+  background: #151515;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.cart button {
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#cart-items {
+  margin: 15px 0;
+  color: #ccc;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  border-top: 1px solid #292929;
+  color: #888;
+  line-height: 2;
+}
+
+footer a {
+  color: white;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 11px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SPINA.</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#shop">SHOP</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <small>WELCOME TO THE WORLD OF SPINA</small>
+  <h1>SPINA APPAREL</h1>
+  <p>NOT JUST CLOTHING. IT'S A STATEMENT.</p>
+  <a href="#shop" class="btn">EXPLORE COLLECTION</a>
+</section>
+
+<section id="shop">
+  <h2 class="section-title">THE COLLECTION</h2>
+  <p class="subtitle">Streetwear made to stand out.</p>
+
+  <div class="products">
+
+    <div class="product">
+      <div class="product-image">SPINA.</div>
+      <h3>SPINA GRAPHIC TEE</h3>
+      <p>R350</p>
+      <button onclick="addToCart('SPINA t shirt',350)">
+        ADD TO CART
+      </button>
+    </div>
+
+    <div class="product">
+      <div class="product-image">SPINA.</div>
+      <h3>SPINA HOODIE</h3>
+      <p>Cooming soon</p>
+    </div>
+
+    
+    </div>
+
+  </div>
+
+  <div class="cart">
+    <h2>YOUR SHOPPING BAG</h2>
+    <div id="cart-items">Your cart is empty.</div>
+    <h3 id="total">Total: R0</h3>
+    <button onclick="checkout()">PROCEED TO CHECKOUT</button>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">ABOUT SPINA</h2>
+  <p>
+    SPINA APPAREL is more than a clothing brand.
+    We represent confidence, individuality and street culture.
+    Our mission is to bring fresh streetwear to the streets
+    and give everyone a way to express themselves.
+  </p>
+  <h3>BE DIFFERENT. BE SPINA.</h3>
+</section>
+
+<section class="coming">
+  <h2>COMING SOON.</h2>
+  <p>THE NEXT GENERATION OF STREETWEAR IS ON ITS WAY.</p>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">GET IN TOUCH</h2>
+  <p>WhatsApp support: 0752946411</p>
+  <p>Instagram: @spina.apparel.co</p>
+
+  <a class="btn"
+     href="https://wa.me/27752946411"
+     target="_blank">
+     CHAT WITH US
+  </a>
+
+  <a class="btn"
+     href="https://instagram.com/spina.apparel.co"
+     target="_blank">
+     FOLLOW US
+  </a>
+</section>
+
+<footer>
+  <h2>SPINA APPAREL</h2>
+  <p>© 2026 SPINA APPAREL. ALL RIGHTS RESERVED.</p>
+  <p>DELIVERING NATIONWIDE ACROSS SOUTH AFRICA.</p>
+</footer>
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+  cart.push({name, price});
+  updateCart();
+}
+
+function updateCart() {
+  const items = document.getElementById("cart-items");
+  const total = document.getElementById("total");
+
+  if (cart.length === 0) {
+    items.innerHTML = "Your cart is empty.";
+  } else {
+    items.innerHTML = cart.map((item, index) =>
+      `${item.name} - R${item.price}
+      <button onclick="removeItem(${index})">REMOVE</button>`
+    ).join("<br>");
+  }
+
+  let sum = cart.reduce((a,b) => a + b.price, 0);
+  total.innerHTML = "Total: R" + sum;
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function checkout() {
+  if (cart.length === 0) {
+    alert("Your shopping bag is empty!");
+    return;
+  }
+
+  let message = "Hello SPINA APPAREL! I would like to place an order:%0A";
+  cart.forEach(item => {
+    message += "%0A" + item.name + " - R" + item.price;
+  });
+
+  let total = cart.reduce((a,b) => a + b.price, 0);
+  message += "%0A%0ATotal: R" + total;
+
+  window.open(
+    "https://wa.me/27752946411?text=" + message,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
+
+
+
